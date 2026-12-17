@@ -1,0 +1,88 @@
+/* Design tokens */
+:root {
+	--brand: #dc3545;
+	--gutter: 1rem;            /* side padding on phones */
+}
+@media (min-width: 768px) {
+	:root {
+		--gutter: 10%;           /* the original 10% side padding on larger screens */
+	}
+}
+
+/* Page frame: the footer stays at the bottom, even on short pages */
+body {
+	font-family: "Google Sans", system-ui, sans-serif;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	min-height: 100dvh;        /* accounts for mobile browser toolbars */
+}
+main {
+	flex: 1;
+	padding: 1rem var(--gutter);
+}
+
+/* Links */
+a {
+	color: var(--brand);
+	text-decoration: none;
+}
+a:hover,
+a:focus-visible {
+	text-decoration: underline;
+}
+
+/* Header and footer */
+header,
+footer {
+	padding: 10px var(--gutter);
+	background-color: #fff;
+	color: var(--brand);
+}
+
+header {
+	display: flex;
+	flex-wrap: wrap;           /* on narrow screens the nav wraps inside the header */
+	align-items: center;
+	justify-content: space-between;
+	box-shadow: 0px 0px 1px 0px #000;
+}
+.logo {
+	font-size: 25px;
+	font-weight: 600;
+	margin-right: 1rem;
+}
+
+nav {
+	margin-left: auto;         /* stays right-aligned when it wraps */
+}
+nav ul {
+	display: flex;
+	list-style: none;
+	padding: 0;
+}
+nav a {
+	display: block;
+	padding: 10px;             /* the whole padded box is tappable */
+}
+nav a[aria-current="page"] {
+	border-bottom: 3px solid var(--brand);
+}
+
+footer {
+	text-align: center;
+	border-top: 1px solid var(--brand);
+}
+
+/* 404 page */
+.error-page {
+	display: grid;
+	place-items: center;
+	align-content: center;
+	text-align: center;
+	font-size: 3em;
+}
+.error-page h1 {
+	font-size: inherit;
+	font-weight: inherit;
+}

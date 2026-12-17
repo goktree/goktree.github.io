@@ -1,0 +1,15 @@
+# Site settings. Used by the SEO plugin for the page title, description and link previews.
+title: GOK Tree
+description: Courses and learning with GOK Tree.   # TODO: replace with your own one-sentence description
+url: https://goktree.in
+image: /img/og-image.jpg   # default picture for link previews (1200x630)
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Files that should not be published on the site
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

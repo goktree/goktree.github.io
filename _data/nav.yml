@@ -1,0 +1,7 @@
+# Main navigation. Add, remove or reorder pages here and every page picks it up.
+- title: Home
+  url: /
+- title: Courses
+  url: /courses/
+- title: Contact
+  url: /contact/
